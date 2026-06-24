@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623934282785",
+    "project_id": "piala-dunia-app",
+    "storage_bucket": "piala-dunia-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623934282785:android:668cc844021393d7a45760",
+        "android_client_info": {
+          "package_name": "com.example.piala_dunia_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOq3q0oT61EY_76E1QPtXXJDWiktrwtxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
